@@ -53,6 +53,7 @@ remote_theme: yaoyao-liu/minimal-light
 exclude:
   - Gemfile
   - Gemfile.lock
+  - AGENTS.md
   - README.md
   - README_zh_Hans.md
   - README_zh_Hant.md
