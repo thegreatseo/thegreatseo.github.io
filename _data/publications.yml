@@ -1,5 +1,15 @@
 main:
 
+  # - title:
+  #   authors:
+  #   arxiv:
+  #   notes:
+
+  - title: Combinatorial transference theorems with sharp thresholds
+    authors: Hyunwoo Lee, Joonkyung Lee, Jaehyeon Seo
+    arxiv: "2612.48913"
+    notes:
+
   - title: Topological Tverberg theorems with tolerance
     authors: Minki Kim, Aleksey Lopez, Jaehyeon Seo, Pablo Soberón
     arxiv: "2612.30206"
