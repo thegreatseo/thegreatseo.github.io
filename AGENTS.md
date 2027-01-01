@@ -51,8 +51,9 @@ reviewed public CV from the separate CV checkout with `make publish` or
 review any local changes to the two destination files first.
 
 The publishing script derives the PDF's Last updated and the quoted ISO
-`cv_last_update` in `_config.yml` from the same date. Never edit the date
-independently. Keep the version query in the CV link. Run
+`cv_last_update` in `_config.yml` from the same date. Show only the English
+month and year in the PDF (e.g. `January 2027`). Keep the full `YYYY-MM-DD`
+in the configuration. Never edit the date independently. Keep the version query in the CV link. Run
 `bundle exec jekyll build`, verify the rendered `?v=YYYY-MM-DD` and check that
 the PDF under `_site/assets/files/` matches the reviewed PDF.
 
