@@ -29,7 +29,7 @@
               </p>
               <div class="talk-metadata">
                 <span class="talk-location">
-                  {{ talk.venue }}, {{ talk.city }}{% if talk.country %}, {{ talk.country }}{% endif %}
+                  {{ talk.venue | escape }}{% if talk.online %} (online){% else %}, {{ talk.city | escape }}{% if talk.country %}, {{ talk.country | escape }}{% endif %}{% endif %}
                 </span>
               </div>
 
