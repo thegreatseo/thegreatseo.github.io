@@ -42,3 +42,20 @@ boolean separate from `type` (e.g. `Poster` or `Lightning talk`). The website
 displays the type and retains invitation status as metadata.
 
 After building, check the entries, dates and locations in `_site/talks/index.html`.
+
+# Public CV
+
+Keep `cv_link` pointing to `/assets/files/CV-Jaehyeon-Seo.pdf`. Prepare a
+reviewed public CV from the separate CV checkout with `make publish` or
+`ruby build.rb publish` on Windows. Run it with this checkout on `main` and
+review any local changes to the two destination files first.
+
+The publishing script derives the PDF's Last updated and the quoted ISO
+`cv_last_update` in `_config.yml` from the same date. Never edit the date
+independently. Keep the version query in the CV link. Run
+`bundle exec jekyll build`, verify the rendered `?v=YYYY-MM-DD` and check that
+the PDF under `_site/assets/files/` matches the reviewed PDF.
+
+Commit the public PDF and any date change together. Keep source files, private
+records, submission copies, standalone lists and build logs out of this repo.
+Publishing prepares local changes only. Push only when explicitly requested.
