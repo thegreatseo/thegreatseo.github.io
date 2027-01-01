@@ -18,3 +18,18 @@ journal: "*The Electronic Journal of Combinatorics* **29**(1), P1.51 (2022)"
 Run `bundle exec jekyll build` and check the journal lines in `_site/index.html`.
 The generated HTML should wrap the journal in `<em>` and only the volume in
 `<strong>`. Keep this file excluded from the generated website.
+
+# Talks
+
+Maintain talks only in `_data/talks.yml`, under `main`, newest first. Use the
+event name in `event` and the presentation title in `title`. Keep the host in
+`venue`, with `city` and optional `country` for the location. For online
+events, retain the online designation in the venue.
+
+Use a full English month and day in `date` (e.g. `August 19`) and a four-digit
+integer in `year`. The event date takes precedence over dates in slide filenames.
+Set `invited: true` for confirmed invited talks. Omit it otherwise. Keep this
+boolean separate from `type` (e.g. `Poster` or `Lightning talk`). The website
+displays the type and retains invitation status as metadata.
+
+After building, check the entries, dates and locations in `_site/talks/index.html`.
